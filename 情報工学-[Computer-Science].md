@@ -1,1 +1,0 @@
-情報工学 [Computer Science]
